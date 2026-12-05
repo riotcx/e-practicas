@@ -1,0 +1,80 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    textColor: ({ theme }) => {
+      const { base: _base, ...colors } = theme("colors");
+      return colors;
+    },
+    extend: {
+      colors: {
+        base: "rgb(var(--c-base) / <alpha-value>)",
+        rail: "rgb(var(--c-rail) / <alpha-value>)",
+        panel: "rgb(var(--c-panel) / <alpha-value>)",
+        panelRaised: "rgb(var(--c-panel-raised) / <alpha-value>)",
+        border: "rgb(var(--c-border) / <alpha-value>)",
+        borderLight: "rgb(var(--c-border-light) / <alpha-value>)",
+        borderSubtle: "rgb(var(--c-border) / <alpha-value>)",
+        ink: "rgb(var(--c-ink) / <alpha-value>)",
+        muted: "rgb(var(--c-muted) / <alpha-value>)",
+        faint: "rgb(var(--c-faint) / <alpha-value>)",
+        signal: "rgb(var(--c-signal) / <alpha-value>)",
+        signalHover: "rgb(var(--c-signal-hover) / <alpha-value>)",
+        signalDim: "rgb(var(--c-signal-dim) / <alpha-value>)",
+        indigo: "rgb(var(--c-indigo) / <alpha-value>)",
+        brand: "rgb(var(--c-brand) / <alpha-value>)",
+        accent: "rgb(var(--c-indigo) / <alpha-value>)",
+        onSignal: "rgb(var(--c-on-signal) / <alpha-value>)",
+        done: "rgb(var(--c-done) / <alpha-value>)",
+        warning: "rgb(var(--c-warning) / <alpha-value>)",
+        danger: "rgb(var(--c-danger) / <alpha-value>)",
+        info: "rgb(var(--c-info) / <alpha-value>)",
+      },
+      fontFamily: {
+        mono: ["JetBrains Mono", "ui-monospace", "SFMono-Regular", "monospace"],
+        sans: ["Inter", "system-ui", "sans-serif"],
+      },
+      fontSize: {
+        "2xs": ["0.6875rem", { lineHeight: "1rem" }],
+        xs: ["0.75rem", { lineHeight: "1.125rem" }],
+        sm: ["0.8125rem", { lineHeight: "1.25rem" }],
+        base: ["0.875rem", { lineHeight: "1.375rem" }],
+        lg: ["1rem", { lineHeight: "1.5rem" }],
+        xl: ["1.125rem", { lineHeight: "1.625rem" }],
+        "2xl": ["1.375rem", { lineHeight: "1.75rem" }],
+        "3xl": ["1.625rem", { lineHeight: "2rem" }],
+        "4xl": ["2rem", { lineHeight: "2.375rem" }],
+      },
+      fontWeight: {
+        bold: "600",
+        extrabold: "600",
+        black: "600",
+      },
+      letterSpacing: {
+        tight: "-0.015em",
+        wide: "0.02em",
+        wider: "0.05em",
+        widest: "0.08em",
+      },
+      borderRadius: {
+        DEFAULT: "0.375rem",
+        md: "0.4375rem",
+        lg: "0.5625rem",
+        xl: "0.75rem",
+        "2xl": "0.875rem",
+        "3xl": "1rem",
+      },
+      boxShadow: {
+        sm: "none",
+        DEFAULT: "none",
+        md: "0 1px 2px rgba(0,0,0,0.22)",
+        lg: "0 8px 24px rgba(0,0,0,0.28)",
+        xl: "0 12px 32px rgba(0,0,0,0.34)",
+        "2xl": "0 16px 48px rgba(0,0,0,0.42)",
+        inner: "none",
+        signal: "0 0 0 1px rgb(var(--c-indigo) / 0.45)",
+      },
+    },
+  },
+  plugins: [],
+};

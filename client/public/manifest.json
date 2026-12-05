@@ -1,0 +1,86 @@
+{
+  "name": "Work OS — Ecosistema Operativo",
+  "short_name": "Work OS",
+  "description": "Sistema operativo de productividad, proyectos, áreas estratégicas y ejecución para Visión Nex.",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "theme_color": "#14161A",
+  "background_color": "#14161A",
+  "categories": [
+    "productivity",
+    "business",
+    "utilities"
+  ],
+  "lang": "es",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "⚡ Prioridades de Hoy",
+      "short_name": "Hoy",
+      "description": "Ver tareas y prioridades para el día de hoy",
+      "url": "./?view=today",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "📅 Planificación Semanal",
+      "short_name": "Semana",
+      "description": "Tablero semanal y distribución de días",
+      "url": "./?view=week",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "📋 Tablero de Tareas",
+      "short_name": "Tareas",
+      "description": "Gestión Kanban y lista de ejecución",
+      "url": "./?view=tasks",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "🏢 Visión Nex",
+      "short_name": "Empresa",
+      "description": "Área corporativa, ofertas, clientes y pipeline",
+      "url": "./?view=company",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
